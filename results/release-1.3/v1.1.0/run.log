@@ -1,0 +1,15 @@
+[10:32:08] v1.1.0: inkentry-cli 1.1.0 / inkentry-server 1.1.0
+[10:32:08] v1.1.0: starting server and waiting for the embedder (excluded from timing)
+inkentry-server started (pid=46808, port=4655).
+  Log: /private/tmp/claude-501/-Users-johan-Spelunk/40c474ca-423b-4bc2-845d-c7d7552f6980/scratchpad/bench13/state/v1.1.0/server.log
+[10:32:18] v1.1.0: health: {"status":"ok","version":"1.1.0","capabilities":["memory","index.embed","search.semantic"],"instance_id":"01a23129-6c9d-742e-af4e-1fba68e97f44","started_by":501,"embedding_dim":896,"accepts_pushed_vectors":true,"embedder":{"state":"ready","detail":null,"engine":"llama","device":"metal"},"limits":{"embed_request_timeout_secs":1800,"max_batch_chunks":256,"embedder_token_cap":8192,"embed_threads":9}}
+[10:32:18] v1.1.0: index code-knownitem-inkentry/v1 (/Users/johan/.cache/inkentry-bench/codeknown/corpora/inkentries-inkentry-ead04c853b8d)
+[10:41:50] v1.1.0: index rc=0 wall=572.4s
+[10:41:50] v1.1.0: evaluate code-knownitem-inkentry/v1
+[10:43:40] v1.1.0: eval rc=0   all            n=375  R@1 0.011  R@5 0.347  R@10 0.565  MRR@10 0.150  file-R@10 0.696
+[10:43:40] v1.1.0: index code-knownitem-lago/v1 (/Users/johan/.cache/inkentry-bench/codeknown/corpora/getlago-lago-02a4bc8d9c0a)
+[11:17:09] v1.1.0: index rc=0 wall=2009.3s
+[11:17:09] v1.1.0: evaluate code-knownitem-lago/v1
+[11:19:00] v1.1.0: eval rc=0   all            n=375  R@1 0.093  R@5 0.429  R@10 0.571  MRR@10 0.234  file-R@10 0.669
+inkentry-server stopped.
+[11:19:04] v1.1.0: done

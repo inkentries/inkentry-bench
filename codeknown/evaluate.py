@@ -219,8 +219,16 @@ def status(corpus: Path, cfg: Path, env: dict) -> dict:
     return json.loads(r.stdout)
 
 
+def _supports_quiet() -> bool:
+    # 1.0.x has no `search -q`; its notices go to stderr either way.
+    r = subprocess.run([inkentry_bin(), "search", "--help"], capture_output=True, text=True)
+    return "--quiet" in r.stdout
+
+
 def search_args(mode: str) -> list[str]:
-    args = ["--only-code", "--no-stale-check", "--format", "json", "-l", str(TOP_K), "-q"]
+    args = ["--only-code", "--no-stale-check", "--format", "json", "-l", str(TOP_K)]
+    if _supports_quiet():
+        args.append("-q")
     if mode == "text":
         args.append("--only-text")
     return args

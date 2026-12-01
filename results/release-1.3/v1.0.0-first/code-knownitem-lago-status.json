@@ -1,0 +1,90 @@
+{
+  "capabilities": {
+    "index_embed": true,
+    "memory_harvest": true,
+    "memory_pull": true,
+    "memory_push": true,
+    "memory_search": true,
+    "search_semantic": true
+  },
+  "db_path": "/Users/johan/.cache/inkentry-bench/codeknown/corpora/getlago-lago-02a4bc8d9c0a/.inkentry/index.db",
+  "drift_candidates": [],
+  "embed_tokens": null,
+  "embed_worker_alive": null,
+  "embedder_state": "ready",
+  "embedding_count": 33645,
+  "embedding_dim": 896,
+  "embedding_pending": 0,
+  "embedding_refresh_pending": null,
+  "file_count": 9071,
+  "has_semantic_search": true,
+  "index_rebuilt_from": null,
+  "indexed_files": 9071,
+  "languages": [
+    {
+      "file_count": 6116,
+      "name": "ruby"
+    },
+    {
+      "file_count": 1687,
+      "name": "tsx"
+    },
+    {
+      "file_count": 910,
+      "name": "typescript"
+    },
+    {
+      "file_count": 137,
+      "name": "json"
+    },
+    {
+      "file_count": 85,
+      "name": "sql"
+    },
+    {
+      "file_count": 77,
+      "name": "go"
+    },
+    {
+      "file_count": 27,
+      "name": "markdown"
+    },
+    {
+      "file_count": 21,
+      "name": "javascript"
+    },
+    {
+      "file_count": 7,
+      "name": "css"
+    },
+    {
+      "file_count": 2,
+      "name": "html"
+    },
+    {
+      "file_count": 1,
+      "name": "text"
+    },
+    {
+      "file_count": 1,
+      "name": "pdf"
+    }
+  ],
+  "last_indexed_at": "2026-12-01T09:39:42Z",
+  "memory_backend": "sqlite",
+  "memory_embedding_pending": 0,
+  "memory_entries": 0,
+  "mode": "offline",
+  "project": "/Users/johan/.cache/inkentry-bench/codeknown/corpora/getlago-lago-02a4bc8d9c0a",
+  "server_url": "http://127.0.0.1:4655",
+  "summary_scheme": "structural_v1",
+  "sync_last_synced_at": null,
+  "sync_pending": null,
+  "tier": "server",
+  "total_chunks": 33645,
+  "usage_7d": {
+    "memory_search": 0,
+    "search": 0
+  },
+  "version": "1.0.0"
+}

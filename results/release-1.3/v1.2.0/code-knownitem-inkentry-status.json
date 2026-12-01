@@ -1,0 +1,168 @@
+{
+  "capabilities": {
+    "index_embed": true,
+    "memory_harvest": true,
+    "memory_pull": true,
+    "memory_push": true,
+    "memory_reconcile": true,
+    "memory_search": true,
+    "search_semantic": true
+  },
+  "db_path": "/Users/johan/.cache/inkentry-bench/codeknown/corpora/inkentries-inkentry-ead04c853b8d/.inkentry/index.db",
+  "drift_candidates": [],
+  "embed_tokens": null,
+  "embed_worker_alive": null,
+  "embedder_state": "ready",
+  "embedding_count": 4509,
+  "embedding_dim": 896,
+  "embedding_pending": 0,
+  "embedding_refresh_pending": null,
+  "file_count": 496,
+  "has_semantic_search": true,
+  "index_rebuilt_from": null,
+  "indexed_files": 496,
+  "languages": [
+    {
+      "file_count": 377,
+      "name": "rust"
+    },
+    {
+      "file_count": 90,
+      "name": "markdown"
+    },
+    {
+      "file_count": 12,
+      "name": "sql"
+    },
+    {
+      "file_count": 12,
+      "name": "json"
+    },
+    {
+      "file_count": 3,
+      "name": "text"
+    },
+    {
+      "file_count": 2,
+      "name": "python"
+    }
+  ],
+  "last_indexed_at": "2026-12-01T11:19:33Z",
+  "memory_backend": "sqlite",
+  "memory_embedding_pending": 0,
+  "memory_entries": 0,
+  "memory_unanchored": 0,
+  "metrics": {
+    "cmp.review_items_per_day": {
+      "denominator": 30,
+      "numerator": 0,
+      "value": 0.0
+    },
+    "events": {
+      "auto.read_rate": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "auto.write_rate": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "by_actor": {
+        "agent": 0,
+        "harvest": 0,
+        "human": 0,
+        "unknown": 0
+      },
+      "calls": {
+        "context": {
+          "explicit": 0,
+          "hook": 0,
+          "total": 0,
+          "unknown": 0
+        },
+        "memory.add": {
+          "explicit": 0,
+          "hook": 0,
+          "total": 0,
+          "unknown": 0
+        },
+        "search": {
+          "explicit": 0,
+          "hook": 0,
+          "total": 0,
+          "unknown": 0
+        }
+      },
+      "latency_ms_p50": null,
+      "tokens_out_p50": null,
+      "use.reconcile_outcomes": {
+        "blocked": 0,
+        "by_resolution": {
+          "abandoned": 0,
+          "contradicts": 0,
+          "distinct": 0,
+          "relates_to": 0,
+          "supersedes": 0
+        }
+      },
+      "use.search_before_write": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "use.search_hit_rate": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "use.sessions_with_context": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "window_days": 7
+    },
+    "rec.entries_in_window": {
+      "answer": 0,
+      "antipattern": 0,
+      "context": 0,
+      "decision": 0,
+      "handoff": 0,
+      "intent": 0,
+      "note": 0,
+      "question": 0,
+      "requirement": 0
+    },
+    "rec.open_question_age_p50": {
+      "median_seconds": null,
+      "sample_size": 0
+    },
+    "rec.supersede_rate": {
+      "denominator": 0,
+      "numerator": 0,
+      "value": null
+    },
+    "rec.time_to_supersede_p50": {
+      "median_seconds": null,
+      "sample_size": 0
+    },
+    "rec.unresolved_conflicts": 0,
+    "window_days": 30
+  },
+  "mode": "offline",
+  "project": "/Users/johan/.cache/inkentry-bench/codeknown/corpora/inkentries-inkentry-ead04c853b8d",
+  "server_url": "http://127.0.0.1:4655",
+  "summary_scheme": "structural_v1",
+  "sync_last_synced_at": null,
+  "sync_pending": null,
+  "text_only_count": 9117,
+  "tier": "server",
+  "total_chunks": 13626,
+  "usage_7d": {
+    "memory_search": 0,
+    "search": 0
+  },
+  "version": "1.2.0"
+}

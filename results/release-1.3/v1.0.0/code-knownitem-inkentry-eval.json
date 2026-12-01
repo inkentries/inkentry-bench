@@ -1,0 +1,3854 @@
+{
+ "run_id": "20261201T121055Z",
+ "timestamp": "2026-12-01T12:10:55+00:00",
+ "benchmark": "codeknown",
+ "evalset": "code-knownitem-inkentry",
+ "evalset_version": 1,
+ "condition": "hybrid",
+ "search_args": [
+  "--only-code",
+  "--no-stale-check",
+  "--format",
+  "json",
+  "-l",
+  "10"
+ ],
+ "search_env": {
+  "INKENTRY_MODE": null
+ },
+ "inkentry_version": "inkentry-cli 1.0.0",
+ "inkentry_bin": "/var/folders/m7/3vmlbqs56qlgmn27z_j90zxr0000gn/T/tb-v1.0.0/release/inkentry",
+ "inkentry_bin_sha256": "78752658bfc7acc4b409b4ff74d9773d1dcbc2073664862df238d169c0a5a31c",
+ "model": "server-bundled embedder",
+ "seed": null,
+ "corpus": {
+  "repo_url": "https://github.com/inkentries/inkentry",
+  "commit": "ead04c853b8d1991e6ec505b61503688a7132de0",
+  "submodules": [],
+  "dir": "/Users/johan/.cache/inkentry-bench/codeknown/corpora/inkentries-inkentry-ead04c853b8d"
+ },
+ "index": {
+  "reused": false,
+  "total_chunks": 9671,
+  "file_count": 496,
+  "embedding_count": 9671,
+  "text_only_count": null,
+  "summary_scheme": "structural_v1",
+  "last_indexed_at": "2026-12-01T11:55:35Z",
+  "tier": "server",
+  "server_url": "http://127.0.0.1:4655"
+ },
+ "samples": 375,
+ "recall_at_1": 0.0107,
+ "recall_at_5": 0.3467,
+ "recall_at_10": 0.5653,
+ "mrr_at_10": 0.1495,
+ "file_recall_at_10": 0.6987,
+ "median_wall_seconds": 0.274,
+ "metrics": {
+  "all": {
+   "n": 375,
+   "recall_at_1": 0.0107,
+   "recall_at_5": 0.3467,
+   "recall_at_10": 0.5653,
+   "mrr_at_10": 0.1495,
+   "file_recall_at_10": 0.6987
+  },
+  "by_style": {
+   "concept": {
+    "n": 125,
+    "recall_at_1": 0.0,
+    "recall_at_5": 0.208,
+    "recall_at_10": 0.4,
+    "mrr_at_10": 0.0844,
+    "file_recall_at_10": 0.568
+   },
+   "keywords": {
+    "n": 125,
+    "recall_at_1": 0.0,
+    "recall_at_5": 0.232,
+    "recall_at_10": 0.464,
+    "mrr_at_10": 0.1071,
+    "file_recall_at_10": 0.608
+   },
+   "identifier": {
+    "n": 125,
+    "recall_at_1": 0.032,
+    "recall_at_5": 0.6,
+    "recall_at_10": 0.832,
+    "mrr_at_10": 0.2571,
+    "file_recall_at_10": 0.92
+   }
+  },
+  "by_language": {
+   "markdown": {
+    "n": 75,
+    "recall_at_1": 0.0133,
+    "recall_at_5": 0.4933,
+    "recall_at_10": 0.6933,
+    "mrr_at_10": 0.2001,
+    "file_recall_at_10": 0.88
+   },
+   "rust": {
+    "n": 300,
+    "recall_at_1": 0.01,
+    "recall_at_5": 0.31,
+    "recall_at_10": 0.5333,
+    "mrr_at_10": 0.1369,
+    "file_recall_at_10": 0.6533
+   }
+  }
+ },
+ "per_query": [
+  {
+   "qid": "0:concept",
+   "tid": 0,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 317.2
+  },
+  {
+   "qid": "0:keywords",
+   "tid": 0,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 336.8
+  },
+  {
+   "qid": "0:identifier",
+   "tid": 0,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 348.2
+  },
+  {
+   "qid": "1:concept",
+   "tid": 1,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 356.0
+  },
+  {
+   "qid": "1:keywords",
+   "tid": 1,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 354.7
+  },
+  {
+   "qid": "1:identifier",
+   "tid": 1,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 359.6
+  },
+  {
+   "qid": "2:concept",
+   "tid": 2,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 225.4
+  },
+  {
+   "qid": "2:keywords",
+   "tid": 2,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 302.8
+  },
+  {
+   "qid": "2:identifier",
+   "tid": 2,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 10,
+   "file_rank": 10,
+   "n_results": 10,
+   "wall_ms": 369.5
+  },
+  {
+   "qid": "3:concept",
+   "tid": 3,
+   "style": "concept",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 357.8
+  },
+  {
+   "qid": "3:keywords",
+   "tid": 3,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 340.0
+  },
+  {
+   "qid": "3:identifier",
+   "tid": 3,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 348.8
+  },
+  {
+   "qid": "4:concept",
+   "tid": 4,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 224.1
+  },
+  {
+   "qid": "4:keywords",
+   "tid": 4,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 263.5
+  },
+  {
+   "qid": "4:identifier",
+   "tid": 4,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 288.0
+  },
+  {
+   "qid": "5:concept",
+   "tid": 5,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 286.2
+  },
+  {
+   "qid": "5:keywords",
+   "tid": 5,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 261.6
+  },
+  {
+   "qid": "5:identifier",
+   "tid": 5,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 283.6
+  },
+  {
+   "qid": "6:concept",
+   "tid": 6,
+   "style": "concept",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 284.8
+  },
+  {
+   "qid": "6:keywords",
+   "tid": 6,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 257.1
+  },
+  {
+   "qid": "6:identifier",
+   "tid": 6,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 273.0
+  },
+  {
+   "qid": "7:concept",
+   "tid": 7,
+   "style": "concept",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 401.1
+  },
+  {
+   "qid": "7:keywords",
+   "tid": 7,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 406.9
+  },
+  {
+   "qid": "7:identifier",
+   "tid": 7,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 383.6
+  },
+  {
+   "qid": "8:concept",
+   "tid": 8,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 214.7
+  },
+  {
+   "qid": "8:keywords",
+   "tid": 8,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 386.5
+  },
+  {
+   "qid": "8:identifier",
+   "tid": 8,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 371.6
+  },
+  {
+   "qid": "9:concept",
+   "tid": 9,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 349.0
+  },
+  {
+   "qid": "9:keywords",
+   "tid": 9,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 338.2
+  },
+  {
+   "qid": "9:identifier",
+   "tid": 9,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 295.6
+  },
+  {
+   "qid": "10:concept",
+   "tid": 10,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 250.7
+  },
+  {
+   "qid": "10:keywords",
+   "tid": 10,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 371.1
+  },
+  {
+   "qid": "10:identifier",
+   "tid": 10,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 391.2
+  },
+  {
+   "qid": "11:concept",
+   "tid": 11,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 265.6
+  },
+  {
+   "qid": "11:keywords",
+   "tid": 11,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 346.7
+  },
+  {
+   "qid": "11:identifier",
+   "tid": 11,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 326.2
+  },
+  {
+   "qid": "12:concept",
+   "tid": 12,
+   "style": "concept",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 195.4
+  },
+  {
+   "qid": "12:keywords",
+   "tid": 12,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 361.0
+  },
+  {
+   "qid": "12:identifier",
+   "tid": 12,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 261.5
+  },
+  {
+   "qid": "13:concept",
+   "tid": 13,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 350.7
+  },
+  {
+   "qid": "13:keywords",
+   "tid": 13,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 391.2
+  },
+  {
+   "qid": "13:identifier",
+   "tid": 13,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 8,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 193.7
+  },
+  {
+   "qid": "14:concept",
+   "tid": 14,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 274.1
+  },
+  {
+   "qid": "14:keywords",
+   "tid": 14,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 299.5
+  },
+  {
+   "qid": "14:identifier",
+   "tid": 14,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 252.7
+  },
+  {
+   "qid": "15:concept",
+   "tid": 15,
+   "style": "concept",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 267.1
+  },
+  {
+   "qid": "15:keywords",
+   "tid": 15,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 255.2
+  },
+  {
+   "qid": "15:identifier",
+   "tid": 15,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 366.2
+  },
+  {
+   "qid": "16:concept",
+   "tid": 16,
+   "style": "concept",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 262.5
+  },
+  {
+   "qid": "16:keywords",
+   "tid": 16,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 246.3
+  },
+  {
+   "qid": "16:identifier",
+   "tid": 16,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 278.5
+  },
+  {
+   "qid": "17:concept",
+   "tid": 17,
+   "style": "concept",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 239.3
+  },
+  {
+   "qid": "17:keywords",
+   "tid": 17,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 183.8
+  },
+  {
+   "qid": "17:identifier",
+   "tid": 17,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 236.1
+  },
+  {
+   "qid": "18:concept",
+   "tid": 18,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 222.9
+  },
+  {
+   "qid": "18:keywords",
+   "tid": 18,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 268.1
+  },
+  {
+   "qid": "18:identifier",
+   "tid": 18,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 323.7
+  },
+  {
+   "qid": "19:concept",
+   "tid": 19,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 274.0
+  },
+  {
+   "qid": "19:keywords",
+   "tid": 19,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 288.9
+  },
+  {
+   "qid": "19:identifier",
+   "tid": 19,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 299.9
+  },
+  {
+   "qid": "20:concept",
+   "tid": 20,
+   "style": "concept",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 259.1
+  },
+  {
+   "qid": "20:keywords",
+   "tid": 20,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 10,
+   "file_rank": 10,
+   "n_results": 10,
+   "wall_ms": 282.3
+  },
+  {
+   "qid": "20:identifier",
+   "tid": 20,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 294.3
+  },
+  {
+   "qid": "21:concept",
+   "tid": 21,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 171.1
+  },
+  {
+   "qid": "21:keywords",
+   "tid": 21,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 215.0
+  },
+  {
+   "qid": "21:identifier",
+   "tid": 21,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 210.2
+  },
+  {
+   "qid": "22:concept",
+   "tid": 22,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 343.9
+  },
+  {
+   "qid": "22:keywords",
+   "tid": 22,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 207.0
+  },
+  {
+   "qid": "22:identifier",
+   "tid": 22,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 279.7
+  },
+  {
+   "qid": "23:concept",
+   "tid": 23,
+   "style": "concept",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 359.5
+  },
+  {
+   "qid": "23:keywords",
+   "tid": 23,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 322.6
+  },
+  {
+   "qid": "23:identifier",
+   "tid": 23,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 338.5
+  },
+  {
+   "qid": "24:concept",
+   "tid": 24,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 116.1
+  },
+  {
+   "qid": "24:keywords",
+   "tid": 24,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 394.3
+  },
+  {
+   "qid": "24:identifier",
+   "tid": 24,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 354.2
+  },
+  {
+   "qid": "25:concept",
+   "tid": 25,
+   "style": "concept",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 272.0
+  },
+  {
+   "qid": "25:keywords",
+   "tid": 25,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 227.2
+  },
+  {
+   "qid": "25:identifier",
+   "tid": 25,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 318.3
+  },
+  {
+   "qid": "26:concept",
+   "tid": 26,
+   "style": "concept",
+   "language": "rust",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 308.8
+  },
+  {
+   "qid": "26:keywords",
+   "tid": 26,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 298.8
+  },
+  {
+   "qid": "26:identifier",
+   "tid": 26,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 244.7
+  },
+  {
+   "qid": "27:concept",
+   "tid": 27,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 323.1
+  },
+  {
+   "qid": "27:keywords",
+   "tid": 27,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 349.8
+  },
+  {
+   "qid": "27:identifier",
+   "tid": 27,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 199.3
+  },
+  {
+   "qid": "28:concept",
+   "tid": 28,
+   "style": "concept",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 307.9
+  },
+  {
+   "qid": "28:keywords",
+   "tid": 28,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 272.6
+  },
+  {
+   "qid": "28:identifier",
+   "tid": 28,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 233.2
+  },
+  {
+   "qid": "29:concept",
+   "tid": 29,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 287.7
+  },
+  {
+   "qid": "29:keywords",
+   "tid": 29,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 186.6
+  },
+  {
+   "qid": "29:identifier",
+   "tid": 29,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 326.7
+  },
+  {
+   "qid": "30:concept",
+   "tid": 30,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 300.6
+  },
+  {
+   "qid": "30:keywords",
+   "tid": 30,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 273.0
+  },
+  {
+   "qid": "30:identifier",
+   "tid": 30,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 287.2
+  },
+  {
+   "qid": "31:concept",
+   "tid": 31,
+   "style": "concept",
+   "language": "rust",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 290.7
+  },
+  {
+   "qid": "31:keywords",
+   "tid": 31,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 314.1
+  },
+  {
+   "qid": "31:identifier",
+   "tid": 31,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 335.9
+  },
+  {
+   "qid": "32:concept",
+   "tid": 32,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 246.5
+  },
+  {
+   "qid": "32:keywords",
+   "tid": 32,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 370.8
+  },
+  {
+   "qid": "32:identifier",
+   "tid": 32,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 362.5
+  },
+  {
+   "qid": "33:concept",
+   "tid": 33,
+   "style": "concept",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 323.4
+  },
+  {
+   "qid": "33:keywords",
+   "tid": 33,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 320.1
+  },
+  {
+   "qid": "33:identifier",
+   "tid": 33,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 320.4
+  },
+  {
+   "qid": "34:concept",
+   "tid": 34,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 219.5
+  },
+  {
+   "qid": "34:keywords",
+   "tid": 34,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 335.2
+  },
+  {
+   "qid": "34:identifier",
+   "tid": 34,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 291.1
+  },
+  {
+   "qid": "35:concept",
+   "tid": 35,
+   "style": "concept",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 286.7
+  },
+  {
+   "qid": "35:keywords",
+   "tid": 35,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 240.8
+  },
+  {
+   "qid": "35:identifier",
+   "tid": 35,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 245.6
+  },
+  {
+   "qid": "36:concept",
+   "tid": 36,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 338.2
+  },
+  {
+   "qid": "36:keywords",
+   "tid": 36,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 316.1
+  },
+  {
+   "qid": "36:identifier",
+   "tid": 36,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 10,
+   "n_results": 10,
+   "wall_ms": 310.2
+  },
+  {
+   "qid": "37:concept",
+   "tid": 37,
+   "style": "concept",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 242.8
+  },
+  {
+   "qid": "37:keywords",
+   "tid": 37,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 325.6
+  },
+  {
+   "qid": "37:identifier",
+   "tid": 37,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 238.4
+  },
+  {
+   "qid": "38:concept",
+   "tid": 38,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 312.2
+  },
+  {
+   "qid": "38:keywords",
+   "tid": 38,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 357.6
+  },
+  {
+   "qid": "38:identifier",
+   "tid": 38,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 10,
+   "file_rank": 10,
+   "n_results": 10,
+   "wall_ms": 291.8
+  },
+  {
+   "qid": "39:concept",
+   "tid": 39,
+   "style": "concept",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 280.9
+  },
+  {
+   "qid": "39:keywords",
+   "tid": 39,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 263.8
+  },
+  {
+   "qid": "39:identifier",
+   "tid": 39,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 285.5
+  },
+  {
+   "qid": "40:concept",
+   "tid": 40,
+   "style": "concept",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 222.8
+  },
+  {
+   "qid": "40:keywords",
+   "tid": 40,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 236.8
+  },
+  {
+   "qid": "40:identifier",
+   "tid": 40,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 225.4
+  },
+  {
+   "qid": "41:concept",
+   "tid": 41,
+   "style": "concept",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 282.7
+  },
+  {
+   "qid": "41:keywords",
+   "tid": 41,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 217.8
+  },
+  {
+   "qid": "41:identifier",
+   "tid": 41,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 241.8
+  },
+  {
+   "qid": "42:concept",
+   "tid": 42,
+   "style": "concept",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 227.7
+  },
+  {
+   "qid": "42:keywords",
+   "tid": 42,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 268.6
+  },
+  {
+   "qid": "42:identifier",
+   "tid": 42,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 200.6
+  },
+  {
+   "qid": "43:concept",
+   "tid": 43,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 311.7
+  },
+  {
+   "qid": "43:keywords",
+   "tid": 43,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 352.3
+  },
+  {
+   "qid": "43:identifier",
+   "tid": 43,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 207.8
+  },
+  {
+   "qid": "44:concept",
+   "tid": 44,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 354.1
+  },
+  {
+   "qid": "44:keywords",
+   "tid": 44,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 294.6
+  },
+  {
+   "qid": "44:identifier",
+   "tid": 44,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 281.7
+  },
+  {
+   "qid": "45:concept",
+   "tid": 45,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 296.3
+  },
+  {
+   "qid": "45:keywords",
+   "tid": 45,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 8,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 290.1
+  },
+  {
+   "qid": "45:identifier",
+   "tid": 45,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 290.8
+  },
+  {
+   "qid": "46:concept",
+   "tid": 46,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 323.0
+  },
+  {
+   "qid": "46:keywords",
+   "tid": 46,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 291.8
+  },
+  {
+   "qid": "46:identifier",
+   "tid": 46,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 298.4
+  },
+  {
+   "qid": "47:concept",
+   "tid": 47,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 213.7
+  },
+  {
+   "qid": "47:keywords",
+   "tid": 47,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 158.9
+  },
+  {
+   "qid": "47:identifier",
+   "tid": 47,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 298.7
+  },
+  {
+   "qid": "48:concept",
+   "tid": 48,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 249.8
+  },
+  {
+   "qid": "48:keywords",
+   "tid": 48,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 270.7
+  },
+  {
+   "qid": "48:identifier",
+   "tid": 48,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 252.8
+  },
+  {
+   "qid": "49:concept",
+   "tid": 49,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 181.6
+  },
+  {
+   "qid": "49:keywords",
+   "tid": 49,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 170.0
+  },
+  {
+   "qid": "49:identifier",
+   "tid": 49,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 263.6
+  },
+  {
+   "qid": "50:concept",
+   "tid": 50,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 286.5
+  },
+  {
+   "qid": "50:keywords",
+   "tid": 50,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 334.0
+  },
+  {
+   "qid": "50:identifier",
+   "tid": 50,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 252.8
+  },
+  {
+   "qid": "51:concept",
+   "tid": 51,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 324.2
+  },
+  {
+   "qid": "51:keywords",
+   "tid": 51,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 283.5
+  },
+  {
+   "qid": "51:identifier",
+   "tid": 51,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 278.5
+  },
+  {
+   "qid": "52:concept",
+   "tid": 52,
+   "style": "concept",
+   "language": "rust",
+   "rank": 10,
+   "file_rank": 10,
+   "n_results": 10,
+   "wall_ms": 315.0
+  },
+  {
+   "qid": "52:keywords",
+   "tid": 52,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 336.5
+  },
+  {
+   "qid": "52:identifier",
+   "tid": 52,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 286.3
+  },
+  {
+   "qid": "53:concept",
+   "tid": 53,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 184.0
+  },
+  {
+   "qid": "53:keywords",
+   "tid": 53,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 311.5
+  },
+  {
+   "qid": "53:identifier",
+   "tid": 53,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 8,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 315.6
+  },
+  {
+   "qid": "54:concept",
+   "tid": 54,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 224.7
+  },
+  {
+   "qid": "54:keywords",
+   "tid": 54,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 343.9
+  },
+  {
+   "qid": "54:identifier",
+   "tid": 54,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 336.1
+  },
+  {
+   "qid": "55:concept",
+   "tid": 55,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 162.7
+  },
+  {
+   "qid": "55:keywords",
+   "tid": 55,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 362.3
+  },
+  {
+   "qid": "55:identifier",
+   "tid": 55,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 220.9
+  },
+  {
+   "qid": "56:concept",
+   "tid": 56,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 207.0
+  },
+  {
+   "qid": "56:keywords",
+   "tid": 56,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 292.3
+  },
+  {
+   "qid": "56:identifier",
+   "tid": 56,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 283.4
+  },
+  {
+   "qid": "57:concept",
+   "tid": 57,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 137.9
+  },
+  {
+   "qid": "57:keywords",
+   "tid": 57,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 306.0
+  },
+  {
+   "qid": "57:identifier",
+   "tid": 57,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 315.9
+  },
+  {
+   "qid": "58:concept",
+   "tid": 58,
+   "style": "concept",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 294.1
+  },
+  {
+   "qid": "58:keywords",
+   "tid": 58,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 294.8
+  },
+  {
+   "qid": "58:identifier",
+   "tid": 58,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 227.0
+  },
+  {
+   "qid": "59:concept",
+   "tid": 59,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 221.1
+  },
+  {
+   "qid": "59:keywords",
+   "tid": 59,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 207.1
+  },
+  {
+   "qid": "59:identifier",
+   "tid": 59,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 190.6
+  },
+  {
+   "qid": "60:concept",
+   "tid": 60,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 184.5
+  },
+  {
+   "qid": "60:keywords",
+   "tid": 60,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 178.4
+  },
+  {
+   "qid": "60:identifier",
+   "tid": 60,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 230.9
+  },
+  {
+   "qid": "61:concept",
+   "tid": 61,
+   "style": "concept",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 390.8
+  },
+  {
+   "qid": "61:keywords",
+   "tid": 61,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 348.7
+  },
+  {
+   "qid": "61:identifier",
+   "tid": 61,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 344.1
+  },
+  {
+   "qid": "62:concept",
+   "tid": 62,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 266.4
+  },
+  {
+   "qid": "62:keywords",
+   "tid": 62,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 250.6
+  },
+  {
+   "qid": "62:identifier",
+   "tid": 62,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 263.5
+  },
+  {
+   "qid": "63:concept",
+   "tid": 63,
+   "style": "concept",
+   "language": "rust",
+   "rank": 10,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 200.3
+  },
+  {
+   "qid": "63:keywords",
+   "tid": 63,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 200.2
+  },
+  {
+   "qid": "63:identifier",
+   "tid": 63,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 10,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 313.3
+  },
+  {
+   "qid": "64:concept",
+   "tid": 64,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 235.1
+  },
+  {
+   "qid": "64:keywords",
+   "tid": 64,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 350.5
+  },
+  {
+   "qid": "64:identifier",
+   "tid": 64,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 333.9
+  },
+  {
+   "qid": "65:concept",
+   "tid": 65,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 206.5
+  },
+  {
+   "qid": "65:keywords",
+   "tid": 65,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 321.0
+  },
+  {
+   "qid": "65:identifier",
+   "tid": 65,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 322.4
+  },
+  {
+   "qid": "66:concept",
+   "tid": 66,
+   "style": "concept",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 356.4
+  },
+  {
+   "qid": "66:keywords",
+   "tid": 66,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 401.2
+  },
+  {
+   "qid": "66:identifier",
+   "tid": 66,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 305.0
+  },
+  {
+   "qid": "67:concept",
+   "tid": 67,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 356.3
+  },
+  {
+   "qid": "67:keywords",
+   "tid": 67,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 235.0
+  },
+  {
+   "qid": "67:identifier",
+   "tid": 67,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 297.2
+  },
+  {
+   "qid": "68:concept",
+   "tid": 68,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 195.0
+  },
+  {
+   "qid": "68:keywords",
+   "tid": 68,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 242.2
+  },
+  {
+   "qid": "68:identifier",
+   "tid": 68,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 273.4
+  },
+  {
+   "qid": "69:concept",
+   "tid": 69,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 222.0
+  },
+  {
+   "qid": "69:keywords",
+   "tid": 69,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 213.6
+  },
+  {
+   "qid": "69:identifier",
+   "tid": 69,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 8,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 229.4
+  },
+  {
+   "qid": "70:concept",
+   "tid": 70,
+   "style": "concept",
+   "language": "rust",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 205.7
+  },
+  {
+   "qid": "70:keywords",
+   "tid": 70,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 309.3
+  },
+  {
+   "qid": "70:identifier",
+   "tid": 70,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 8,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 366.4
+  },
+  {
+   "qid": "71:concept",
+   "tid": 71,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 311.3
+  },
+  {
+   "qid": "71:keywords",
+   "tid": 71,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 302.1
+  },
+  {
+   "qid": "71:identifier",
+   "tid": 71,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 318.5
+  },
+  {
+   "qid": "72:concept",
+   "tid": 72,
+   "style": "concept",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 244.8
+  },
+  {
+   "qid": "72:keywords",
+   "tid": 72,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 258.3
+  },
+  {
+   "qid": "72:identifier",
+   "tid": 72,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 313.7
+  },
+  {
+   "qid": "73:concept",
+   "tid": 73,
+   "style": "concept",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 208.3
+  },
+  {
+   "qid": "73:keywords",
+   "tid": 73,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 297.9
+  },
+  {
+   "qid": "73:identifier",
+   "tid": 73,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 355.7
+  },
+  {
+   "qid": "74:concept",
+   "tid": 74,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 330.6
+  },
+  {
+   "qid": "74:keywords",
+   "tid": 74,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 229.1
+  },
+  {
+   "qid": "74:identifier",
+   "tid": 74,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 271.6
+  },
+  {
+   "qid": "75:concept",
+   "tid": 75,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 275.5
+  },
+  {
+   "qid": "75:keywords",
+   "tid": 75,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 226.3
+  },
+  {
+   "qid": "75:identifier",
+   "tid": 75,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 324.2
+  },
+  {
+   "qid": "76:concept",
+   "tid": 76,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 433.8
+  },
+  {
+   "qid": "76:keywords",
+   "tid": 76,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 406.7
+  },
+  {
+   "qid": "76:identifier",
+   "tid": 76,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 400.7
+  },
+  {
+   "qid": "77:concept",
+   "tid": 77,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 237.4
+  },
+  {
+   "qid": "77:keywords",
+   "tid": 77,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 184.4
+  },
+  {
+   "qid": "77:identifier",
+   "tid": 77,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 276.8
+  },
+  {
+   "qid": "78:concept",
+   "tid": 78,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 343.0
+  },
+  {
+   "qid": "78:keywords",
+   "tid": 78,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 291.7
+  },
+  {
+   "qid": "78:identifier",
+   "tid": 78,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 321.2
+  },
+  {
+   "qid": "79:concept",
+   "tid": 79,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 194.1
+  },
+  {
+   "qid": "79:keywords",
+   "tid": 79,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 325.2
+  },
+  {
+   "qid": "79:identifier",
+   "tid": 79,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 334.7
+  },
+  {
+   "qid": "80:concept",
+   "tid": 80,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 193.2
+  },
+  {
+   "qid": "80:keywords",
+   "tid": 80,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 145.7
+  },
+  {
+   "qid": "80:identifier",
+   "tid": 80,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 295.7
+  },
+  {
+   "qid": "81:concept",
+   "tid": 81,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 291.8
+  },
+  {
+   "qid": "81:keywords",
+   "tid": 81,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 263.7
+  },
+  {
+   "qid": "81:identifier",
+   "tid": 81,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 206.7
+  },
+  {
+   "qid": "82:concept",
+   "tid": 82,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 312.5
+  },
+  {
+   "qid": "82:keywords",
+   "tid": 82,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 273.0
+  },
+  {
+   "qid": "82:identifier",
+   "tid": 82,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 278.5
+  },
+  {
+   "qid": "83:concept",
+   "tid": 83,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 291.6
+  },
+  {
+   "qid": "83:keywords",
+   "tid": 83,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 246.0
+  },
+  {
+   "qid": "83:identifier",
+   "tid": 83,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 248.0
+  },
+  {
+   "qid": "84:concept",
+   "tid": 84,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 310.1
+  },
+  {
+   "qid": "84:keywords",
+   "tid": 84,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 291.5
+  },
+  {
+   "qid": "84:identifier",
+   "tid": 84,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 349.5
+  },
+  {
+   "qid": "85:concept",
+   "tid": 85,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 261.8
+  },
+  {
+   "qid": "85:keywords",
+   "tid": 85,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 285.8
+  },
+  {
+   "qid": "85:identifier",
+   "tid": 85,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 249.7
+  },
+  {
+   "qid": "86:concept",
+   "tid": 86,
+   "style": "concept",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 360.2
+  },
+  {
+   "qid": "86:keywords",
+   "tid": 86,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 370.9
+  },
+  {
+   "qid": "86:identifier",
+   "tid": 86,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 297.3
+  },
+  {
+   "qid": "87:concept",
+   "tid": 87,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 366.2
+  },
+  {
+   "qid": "87:keywords",
+   "tid": 87,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 338.6
+  },
+  {
+   "qid": "87:identifier",
+   "tid": 87,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 248.6
+  },
+  {
+   "qid": "88:concept",
+   "tid": 88,
+   "style": "concept",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 240.8
+  },
+  {
+   "qid": "88:keywords",
+   "tid": 88,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 341.4
+  },
+  {
+   "qid": "88:identifier",
+   "tid": 88,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 245.5
+  },
+  {
+   "qid": "89:concept",
+   "tid": 89,
+   "style": "concept",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 230.1
+  },
+  {
+   "qid": "89:keywords",
+   "tid": 89,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 239.0
+  },
+  {
+   "qid": "89:identifier",
+   "tid": 89,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 10,
+   "file_rank": 10,
+   "n_results": 10,
+   "wall_ms": 218.3
+  },
+  {
+   "qid": "90:concept",
+   "tid": 90,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 313.6
+  },
+  {
+   "qid": "90:keywords",
+   "tid": 90,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 10,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 288.3
+  },
+  {
+   "qid": "90:identifier",
+   "tid": 90,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 340.6
+  },
+  {
+   "qid": "91:concept",
+   "tid": 91,
+   "style": "concept",
+   "language": "rust",
+   "rank": 7,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 331.3
+  },
+  {
+   "qid": "91:keywords",
+   "tid": 91,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 352.9
+  },
+  {
+   "qid": "91:identifier",
+   "tid": 91,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 315.1
+  },
+  {
+   "qid": "92:concept",
+   "tid": 92,
+   "style": "concept",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 203.9
+  },
+  {
+   "qid": "92:keywords",
+   "tid": 92,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 6,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 151.4
+  },
+  {
+   "qid": "92:identifier",
+   "tid": 92,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 357.5
+  },
+  {
+   "qid": "93:concept",
+   "tid": 93,
+   "style": "concept",
+   "language": "rust",
+   "rank": 10,
+   "file_rank": 10,
+   "n_results": 10,
+   "wall_ms": 234.5
+  },
+  {
+   "qid": "93:keywords",
+   "tid": 93,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 278.8
+  },
+  {
+   "qid": "93:identifier",
+   "tid": 93,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 269.1
+  },
+  {
+   "qid": "94:concept",
+   "tid": 94,
+   "style": "concept",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 233.1
+  },
+  {
+   "qid": "94:keywords",
+   "tid": 94,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 272.3
+  },
+  {
+   "qid": "94:identifier",
+   "tid": 94,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 249.8
+  },
+  {
+   "qid": "95:concept",
+   "tid": 95,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 210.3
+  },
+  {
+   "qid": "95:keywords",
+   "tid": 95,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 287.6
+  },
+  {
+   "qid": "95:identifier",
+   "tid": 95,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 192.8
+  },
+  {
+   "qid": "96:concept",
+   "tid": 96,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 281.7
+  },
+  {
+   "qid": "96:keywords",
+   "tid": 96,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 361.7
+  },
+  {
+   "qid": "96:identifier",
+   "tid": 96,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 4,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 316.7
+  },
+  {
+   "qid": "97:concept",
+   "tid": 97,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 287.5
+  },
+  {
+   "qid": "97:keywords",
+   "tid": 97,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 251.8
+  },
+  {
+   "qid": "97:identifier",
+   "tid": 97,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 257.7
+  },
+  {
+   "qid": "98:concept",
+   "tid": 98,
+   "style": "concept",
+   "language": "rust",
+   "rank": null,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 211.2
+  },
+  {
+   "qid": "98:keywords",
+   "tid": 98,
+   "style": "keywords",
+   "language": "rust",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 361.5
+  },
+  {
+   "qid": "98:identifier",
+   "tid": 98,
+   "style": "identifier",
+   "language": "rust",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 182.7
+  },
+  {
+   "qid": "99:concept",
+   "tid": 99,
+   "style": "concept",
+   "language": "rust",
+   "rank": 9,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 321.3
+  },
+  {
+   "qid": "99:keywords",
+   "tid": 99,
+   "style": "keywords",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 293.6
+  },
+  {
+   "qid": "99:identifier",
+   "tid": 99,
+   "style": "identifier",
+   "language": "rust",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 313.6
+  },
+  {
+   "qid": "100:concept",
+   "tid": 100,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 281.2
+  },
+  {
+   "qid": "100:keywords",
+   "tid": 100,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 330.2
+  },
+  {
+   "qid": "100:identifier",
+   "tid": 100,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 205.7
+  },
+  {
+   "qid": "101:concept",
+   "tid": 101,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 156.0
+  },
+  {
+   "qid": "101:keywords",
+   "tid": 101,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 315.9
+  },
+  {
+   "qid": "101:identifier",
+   "tid": 101,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 265.4
+  },
+  {
+   "qid": "102:concept",
+   "tid": 102,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 295.0
+  },
+  {
+   "qid": "102:keywords",
+   "tid": 102,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 308.1
+  },
+  {
+   "qid": "102:identifier",
+   "tid": 102,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 275.4
+  },
+  {
+   "qid": "103:concept",
+   "tid": 103,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 199.6
+  },
+  {
+   "qid": "103:keywords",
+   "tid": 103,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 181.5
+  },
+  {
+   "qid": "103:identifier",
+   "tid": 103,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 203.9
+  },
+  {
+   "qid": "104:concept",
+   "tid": 104,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 202.3
+  },
+  {
+   "qid": "104:keywords",
+   "tid": 104,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 9,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 245.7
+  },
+  {
+   "qid": "104:identifier",
+   "tid": 104,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 278.3
+  },
+  {
+   "qid": "105:concept",
+   "tid": 105,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 196.4
+  },
+  {
+   "qid": "105:keywords",
+   "tid": 105,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 199.1
+  },
+  {
+   "qid": "105:identifier",
+   "tid": 105,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 9,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 161.1
+  },
+  {
+   "qid": "106:concept",
+   "tid": 106,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 156.1
+  },
+  {
+   "qid": "106:keywords",
+   "tid": 106,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 261.6
+  },
+  {
+   "qid": "106:identifier",
+   "tid": 106,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 307.1
+  },
+  {
+   "qid": "107:concept",
+   "tid": 107,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 202.3
+  },
+  {
+   "qid": "107:keywords",
+   "tid": 107,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 225.1
+  },
+  {
+   "qid": "107:identifier",
+   "tid": 107,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 273.6
+  },
+  {
+   "qid": "108:concept",
+   "tid": 108,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 10,
+   "n_results": 10,
+   "wall_ms": 189.8
+  },
+  {
+   "qid": "108:keywords",
+   "tid": 108,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 8,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 189.2
+  },
+  {
+   "qid": "108:identifier",
+   "tid": 108,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 6,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 186.0
+  },
+  {
+   "qid": "109:concept",
+   "tid": 109,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 147.9
+  },
+  {
+   "qid": "109:keywords",
+   "tid": 109,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 133.6
+  },
+  {
+   "qid": "109:identifier",
+   "tid": 109,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 144.5
+  },
+  {
+   "qid": "110:concept",
+   "tid": 110,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 175.6
+  },
+  {
+   "qid": "110:keywords",
+   "tid": 110,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 174.7
+  },
+  {
+   "qid": "110:identifier",
+   "tid": 110,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 252.0
+  },
+  {
+   "qid": "111:concept",
+   "tid": 111,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 250.7
+  },
+  {
+   "qid": "111:keywords",
+   "tid": 111,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 9,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 219.6
+  },
+  {
+   "qid": "111:identifier",
+   "tid": 111,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 217.6
+  },
+  {
+   "qid": "112:concept",
+   "tid": 112,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 207.2
+  },
+  {
+   "qid": "112:keywords",
+   "tid": 112,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 165.9
+  },
+  {
+   "qid": "112:identifier",
+   "tid": 112,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 249.5
+  },
+  {
+   "qid": "113:concept",
+   "tid": 113,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 270.0
+  },
+  {
+   "qid": "113:keywords",
+   "tid": 113,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 332.8
+  },
+  {
+   "qid": "113:identifier",
+   "tid": 113,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 235.6
+  },
+  {
+   "qid": "114:concept",
+   "tid": 114,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 166.2
+  },
+  {
+   "qid": "114:keywords",
+   "tid": 114,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 267.2
+  },
+  {
+   "qid": "114:identifier",
+   "tid": 114,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 162.0
+  },
+  {
+   "qid": "115:concept",
+   "tid": 115,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 140.8
+  },
+  {
+   "qid": "115:keywords",
+   "tid": 115,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 200.9
+  },
+  {
+   "qid": "115:identifier",
+   "tid": 115,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 179.6
+  },
+  {
+   "qid": "116:concept",
+   "tid": 116,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 5,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 156.7
+  },
+  {
+   "qid": "116:keywords",
+   "tid": 116,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 143.9
+  },
+  {
+   "qid": "116:identifier",
+   "tid": 116,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 140.5
+  },
+  {
+   "qid": "117:concept",
+   "tid": 117,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 139.0
+  },
+  {
+   "qid": "117:keywords",
+   "tid": 117,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 142.8
+  },
+  {
+   "qid": "117:identifier",
+   "tid": 117,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 275.0
+  },
+  {
+   "qid": "118:concept",
+   "tid": 118,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 144.2
+  },
+  {
+   "qid": "118:keywords",
+   "tid": 118,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 6,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 197.8
+  },
+  {
+   "qid": "118:identifier",
+   "tid": 118,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 192.1
+  },
+  {
+   "qid": "119:concept",
+   "tid": 119,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 111.2
+  },
+  {
+   "qid": "119:keywords",
+   "tid": 119,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 8,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 189.3
+  },
+  {
+   "qid": "119:identifier",
+   "tid": 119,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 4,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 133.2
+  },
+  {
+   "qid": "120:concept",
+   "tid": 120,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 5,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 204.9
+  },
+  {
+   "qid": "120:keywords",
+   "tid": 120,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 356.9
+  },
+  {
+   "qid": "120:identifier",
+   "tid": 120,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 344.0
+  },
+  {
+   "qid": "121:concept",
+   "tid": 121,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 219.5
+  },
+  {
+   "qid": "121:keywords",
+   "tid": 121,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 185.9
+  },
+  {
+   "qid": "121:identifier",
+   "tid": 121,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 156.8
+  },
+  {
+   "qid": "122:concept",
+   "tid": 122,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 197.1
+  },
+  {
+   "qid": "122:keywords",
+   "tid": 122,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 202.9
+  },
+  {
+   "qid": "122:identifier",
+   "tid": 122,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 225.7
+  },
+  {
+   "qid": "123:concept",
+   "tid": 123,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 7,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 270.1
+  },
+  {
+   "qid": "123:keywords",
+   "tid": 123,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 339.2
+  },
+  {
+   "qid": "123:identifier",
+   "tid": 123,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 4,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 271.1
+  },
+  {
+   "qid": "124:concept",
+   "tid": 124,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 183.9
+  },
+  {
+   "qid": "124:keywords",
+   "tid": 124,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 143.1
+  },
+  {
+   "qid": "124:identifier",
+   "tid": 124,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 4,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 166.2
+  }
+ ]
+}
