@@ -4,3 +4,5 @@
 !flash-harness-matrix/**
 !codesearchnet-baseline/
 !codesearchnet-baseline/**
+!semble/
+!semble/**
