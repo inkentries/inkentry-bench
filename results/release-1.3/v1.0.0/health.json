@@ -1,0 +1,1 @@
+{"status":"ok","version":"1.0.0","capabilities":["memory","index.embed","search.semantic"],"instance_id":"01a23175-6fa1-77c1-ab2a-7201bf29b5fb","started_by":501,"embedding_dim":896,"accepts_pushed_vectors":true,"embedder":{"state":"ready","detail":null},"limits":{"embed_request_timeout_secs":1800,"max_batch_chunks":256,"embedder_token_cap":8192,"embed_threads":9}}

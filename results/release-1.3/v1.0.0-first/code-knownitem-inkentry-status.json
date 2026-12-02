@@ -1,0 +1,66 @@
+{
+  "capabilities": {
+    "index_embed": true,
+    "memory_harvest": true,
+    "memory_pull": true,
+    "memory_push": true,
+    "memory_search": true,
+    "search_semantic": true
+  },
+  "db_path": "/Users/johan/.cache/inkentry-bench/codeknown/corpora/inkentries-inkentry-ead04c853b8d/.inkentry/index.db",
+  "drift_candidates": [],
+  "embed_tokens": null,
+  "embed_worker_alive": null,
+  "embedder_state": "ready",
+  "embedding_count": 9671,
+  "embedding_dim": 896,
+  "embedding_pending": 0,
+  "embedding_refresh_pending": null,
+  "file_count": 496,
+  "has_semantic_search": true,
+  "index_rebuilt_from": null,
+  "indexed_files": 496,
+  "languages": [
+    {
+      "file_count": 377,
+      "name": "rust"
+    },
+    {
+      "file_count": 90,
+      "name": "markdown"
+    },
+    {
+      "file_count": 12,
+      "name": "sql"
+    },
+    {
+      "file_count": 12,
+      "name": "json"
+    },
+    {
+      "file_count": 3,
+      "name": "text"
+    },
+    {
+      "file_count": 2,
+      "name": "python"
+    }
+  ],
+  "last_indexed_at": "2026-12-01T09:24:55Z",
+  "memory_backend": "sqlite",
+  "memory_embedding_pending": 0,
+  "memory_entries": 0,
+  "mode": "offline",
+  "project": "/Users/johan/.cache/inkentry-bench/codeknown/corpora/inkentries-inkentry-ead04c853b8d",
+  "server_url": "http://127.0.0.1:4655",
+  "summary_scheme": "structural_v1",
+  "sync_last_synced_at": null,
+  "sync_pending": null,
+  "tier": "server",
+  "total_chunks": 9671,
+  "usage_7d": {
+    "memory_search": 0,
+    "search": 0
+  },
+  "version": "1.0.0"
+}

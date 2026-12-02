@@ -1,0 +1,3890 @@
+{
+ "run_id": "20261201T115455Z",
+ "timestamp": "2026-12-01T11:54:55+00:00",
+ "benchmark": "codeknown",
+ "evalset": "code-knownitem-lago",
+ "evalset_version": 1,
+ "condition": "hybrid",
+ "search_args": [
+  "--only-code",
+  "--no-stale-check",
+  "--format",
+  "json",
+  "-l",
+  "10",
+  "-q"
+ ],
+ "search_env": {
+  "INKENTRY_MODE": null
+ },
+ "inkentry_version": "inkentry-cli 1.3.0",
+ "inkentry_bin": "/var/folders/m7/3vmlbqs56qlgmn27z_j90zxr0000gn/T/tb-v1.3.0/release/inkentry",
+ "inkentry_bin_sha256": "01fcfab53661c5a4e90d6ffa0c66ac84d8e980f06815f67e97adcb0d3f38db58",
+ "model": "server-bundled embedder",
+ "seed": null,
+ "corpus": {
+  "repo_url": "https://github.com/getlago/lago",
+  "commit": "02a4bc8d9c0ab4201875d8615a09c48a2f2a4d31",
+  "submodules": [
+   {
+    "path": "api",
+    "url": "https://github.com/getlago/lago-api",
+    "commit": "731388fca8d8b29d4c9a900d0f6325a509e8ab05"
+   },
+   {
+    "path": "front",
+    "url": "https://github.com/getlago/lago-front",
+    "commit": "dbde5273ec3f9c3c803845146ed0689fca16263a"
+   }
+  ],
+  "dir": "/Users/johan/.cache/inkentry-bench/codeknown/corpora/getlago-lago-02a4bc8d9c0a"
+ },
+ "index": {
+  "reused": false,
+  "total_chunks": 46992,
+  "file_count": 9070,
+  "embedding_count": 24065,
+  "text_only_count": 22927,
+  "summary_scheme": "structural_v1",
+  "last_indexed_at": "2026-12-01T11:45:32Z",
+  "tier": "server",
+  "server_url": "http://127.0.0.1:4655"
+ },
+ "samples": 375,
+ "recall_at_1": 0.584,
+ "recall_at_5": 0.7813,
+ "recall_at_10": 0.8613,
+ "mrr_at_10": 0.6743,
+ "file_recall_at_10": 0.9173,
+ "median_wall_seconds": 0.123,
+ "metrics": {
+  "all": {
+   "n": 375,
+   "recall_at_1": 0.584,
+   "recall_at_5": 0.7813,
+   "recall_at_10": 0.8613,
+   "mrr_at_10": 0.6743,
+   "file_recall_at_10": 0.9173
+  },
+  "by_style": {
+   "concept": {
+    "n": 125,
+    "recall_at_1": 0.504,
+    "recall_at_5": 0.736,
+    "recall_at_10": 0.824,
+    "mrr_at_10": 0.6146,
+    "file_recall_at_10": 0.856
+   },
+   "keywords": {
+    "n": 125,
+    "recall_at_1": 0.48,
+    "recall_at_5": 0.712,
+    "recall_at_10": 0.824,
+    "mrr_at_10": 0.5807,
+    "file_recall_at_10": 0.904
+   },
+   "identifier": {
+    "n": 125,
+    "recall_at_1": 0.768,
+    "recall_at_5": 0.896,
+    "recall_at_10": 0.936,
+    "mrr_at_10": 0.8274,
+    "file_recall_at_10": 0.992
+   }
+  },
+  "by_language": {
+   "go": {
+    "n": 45,
+    "recall_at_1": 0.7111,
+    "recall_at_5": 0.9111,
+    "recall_at_10": 0.9556,
+    "mrr_at_10": 0.8062,
+    "file_recall_at_10": 0.9778
+   },
+   "markdown": {
+    "n": 60,
+    "recall_at_1": 0.55,
+    "recall_at_5": 0.75,
+    "recall_at_10": 0.8667,
+    "mrr_at_10": 0.6482,
+    "file_recall_at_10": 0.9667
+   },
+   "ruby": {
+    "n": 210,
+    "recall_at_1": 0.5714,
+    "recall_at_5": 0.7524,
+    "recall_at_10": 0.8381,
+    "mrr_at_10": 0.6529,
+    "file_recall_at_10": 0.9
+   },
+   "tsx": {
+    "n": 27,
+    "recall_at_1": 0.7407,
+    "recall_at_5": 0.8889,
+    "recall_at_10": 0.9259,
+    "mrr_at_10": 0.8006,
+    "file_recall_at_10": 0.9259
+   },
+   "typescript": {
+    "n": 33,
+    "recall_at_1": 0.4242,
+    "recall_at_5": 0.7576,
+    "recall_at_10": 0.8182,
+    "mrr_at_10": 0.5745,
+    "file_recall_at_10": 0.8485
+   }
+  }
+ },
+ "per_query": [
+  {
+   "qid": "0:concept",
+   "tid": 0,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 146.5
+  },
+  {
+   "qid": "0:keywords",
+   "tid": 0,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 120.9
+  },
+  {
+   "qid": "0:identifier",
+   "tid": 0,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 122.7
+  },
+  {
+   "qid": "1:concept",
+   "tid": 1,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 135.5
+  },
+  {
+   "qid": "1:keywords",
+   "tid": 1,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 128.1
+  },
+  {
+   "qid": "1:identifier",
+   "tid": 1,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 129.4
+  },
+  {
+   "qid": "2:concept",
+   "tid": 2,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 144.3
+  },
+  {
+   "qid": "2:keywords",
+   "tid": 2,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 136.3
+  },
+  {
+   "qid": "2:identifier",
+   "tid": 2,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 125.8
+  },
+  {
+   "qid": "3:concept",
+   "tid": 3,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 142.8
+  },
+  {
+   "qid": "3:keywords",
+   "tid": 3,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 145.9
+  },
+  {
+   "qid": "3:identifier",
+   "tid": 3,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 132.2
+  },
+  {
+   "qid": "4:concept",
+   "tid": 4,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 153.8
+  },
+  {
+   "qid": "4:keywords",
+   "tid": 4,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 127.6
+  },
+  {
+   "qid": "4:identifier",
+   "tid": 4,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 4,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 167.3
+  },
+  {
+   "qid": "5:concept",
+   "tid": 5,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 138.4
+  },
+  {
+   "qid": "5:keywords",
+   "tid": 5,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 126.0
+  },
+  {
+   "qid": "5:identifier",
+   "tid": 5,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 124.2
+  },
+  {
+   "qid": "6:concept",
+   "tid": 6,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 132.4
+  },
+  {
+   "qid": "6:keywords",
+   "tid": 6,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 134.8
+  },
+  {
+   "qid": "6:identifier",
+   "tid": 6,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 118.2
+  },
+  {
+   "qid": "7:concept",
+   "tid": 7,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 9,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 126.4
+  },
+  {
+   "qid": "7:keywords",
+   "tid": 7,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 115.1
+  },
+  {
+   "qid": "7:identifier",
+   "tid": 7,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 149.7
+  },
+  {
+   "qid": "8:concept",
+   "tid": 8,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 127.5
+  },
+  {
+   "qid": "8:keywords",
+   "tid": 8,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 121.9
+  },
+  {
+   "qid": "8:identifier",
+   "tid": 8,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 118.2
+  },
+  {
+   "qid": "9:concept",
+   "tid": 9,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 133.8
+  },
+  {
+   "qid": "9:keywords",
+   "tid": 9,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 4,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 115.8
+  },
+  {
+   "qid": "9:identifier",
+   "tid": 9,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 117.3
+  },
+  {
+   "qid": "10:concept",
+   "tid": 10,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 9,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 146.1
+  },
+  {
+   "qid": "10:keywords",
+   "tid": 10,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 4,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 121.9
+  },
+  {
+   "qid": "10:identifier",
+   "tid": 10,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 118.1
+  },
+  {
+   "qid": "11:concept",
+   "tid": 11,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 135.5
+  },
+  {
+   "qid": "11:keywords",
+   "tid": 11,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 115.4
+  },
+  {
+   "qid": "11:identifier",
+   "tid": 11,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 5,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 117.8
+  },
+  {
+   "qid": "12:concept",
+   "tid": 12,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 132.6
+  },
+  {
+   "qid": "12:keywords",
+   "tid": 12,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 126.5
+  },
+  {
+   "qid": "12:identifier",
+   "tid": 12,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 129.3
+  },
+  {
+   "qid": "13:concept",
+   "tid": 13,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 124.6
+  },
+  {
+   "qid": "13:keywords",
+   "tid": 13,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 115.6
+  },
+  {
+   "qid": "13:identifier",
+   "tid": 13,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 3,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 118.8
+  },
+  {
+   "qid": "14:concept",
+   "tid": 14,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 137.5
+  },
+  {
+   "qid": "14:keywords",
+   "tid": 14,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 10,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 117.8
+  },
+  {
+   "qid": "14:identifier",
+   "tid": 14,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 132.7
+  },
+  {
+   "qid": "15:concept",
+   "tid": 15,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 161.6
+  },
+  {
+   "qid": "15:keywords",
+   "tid": 15,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 125.2
+  },
+  {
+   "qid": "15:identifier",
+   "tid": 15,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 130.8
+  },
+  {
+   "qid": "16:concept",
+   "tid": 16,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 129.8
+  },
+  {
+   "qid": "16:keywords",
+   "tid": 16,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 129.9
+  },
+  {
+   "qid": "16:identifier",
+   "tid": 16,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 118.8
+  },
+  {
+   "qid": "17:concept",
+   "tid": 17,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 133.4
+  },
+  {
+   "qid": "17:keywords",
+   "tid": 17,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 122.6
+  },
+  {
+   "qid": "17:identifier",
+   "tid": 17,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 121.5
+  },
+  {
+   "qid": "18:concept",
+   "tid": 18,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 134.3
+  },
+  {
+   "qid": "18:keywords",
+   "tid": 18,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 124.0
+  },
+  {
+   "qid": "18:identifier",
+   "tid": 18,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 128.7
+  },
+  {
+   "qid": "19:concept",
+   "tid": 19,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 131.7
+  },
+  {
+   "qid": "19:keywords",
+   "tid": 19,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 131.8
+  },
+  {
+   "qid": "19:identifier",
+   "tid": 19,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 138.0
+  },
+  {
+   "qid": "20:concept",
+   "tid": 20,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 125.2
+  },
+  {
+   "qid": "20:keywords",
+   "tid": 20,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 115.1
+  },
+  {
+   "qid": "20:identifier",
+   "tid": 20,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 112.8
+  },
+  {
+   "qid": "21:concept",
+   "tid": 21,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 138.0
+  },
+  {
+   "qid": "21:keywords",
+   "tid": 21,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 121.1
+  },
+  {
+   "qid": "21:identifier",
+   "tid": 21,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 136.5
+  },
+  {
+   "qid": "22:concept",
+   "tid": 22,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 142.2
+  },
+  {
+   "qid": "22:keywords",
+   "tid": 22,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 119.5
+  },
+  {
+   "qid": "22:identifier",
+   "tid": 22,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 119.6
+  },
+  {
+   "qid": "23:concept",
+   "tid": 23,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 126.3
+  },
+  {
+   "qid": "23:keywords",
+   "tid": 23,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 125.6
+  },
+  {
+   "qid": "23:identifier",
+   "tid": 23,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 120.7
+  },
+  {
+   "qid": "24:concept",
+   "tid": 24,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 139.6
+  },
+  {
+   "qid": "24:keywords",
+   "tid": 24,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 116.8
+  },
+  {
+   "qid": "24:identifier",
+   "tid": 24,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 120.3
+  },
+  {
+   "qid": "25:concept",
+   "tid": 25,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 9,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 133.1
+  },
+  {
+   "qid": "25:keywords",
+   "tid": 25,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 119.2
+  },
+  {
+   "qid": "25:identifier",
+   "tid": 25,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 119.3
+  },
+  {
+   "qid": "26:concept",
+   "tid": 26,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 137.5
+  },
+  {
+   "qid": "26:keywords",
+   "tid": 26,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 10,
+   "file_rank": 10,
+   "n_results": 10,
+   "wall_ms": 109.3
+  },
+  {
+   "qid": "26:identifier",
+   "tid": 26,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 117.4
+  },
+  {
+   "qid": "27:concept",
+   "tid": 27,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 147.3
+  },
+  {
+   "qid": "27:keywords",
+   "tid": 27,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 110.0
+  },
+  {
+   "qid": "27:identifier",
+   "tid": 27,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 119.8
+  },
+  {
+   "qid": "28:concept",
+   "tid": 28,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 133.5
+  },
+  {
+   "qid": "28:keywords",
+   "tid": 28,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 104.6
+  },
+  {
+   "qid": "28:identifier",
+   "tid": 28,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 132.3
+  },
+  {
+   "qid": "29:concept",
+   "tid": 29,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 147.0
+  },
+  {
+   "qid": "29:keywords",
+   "tid": 29,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 130.0
+  },
+  {
+   "qid": "29:identifier",
+   "tid": 29,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 125.7
+  },
+  {
+   "qid": "30:concept",
+   "tid": 30,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 138.1
+  },
+  {
+   "qid": "30:keywords",
+   "tid": 30,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 126.0
+  },
+  {
+   "qid": "30:identifier",
+   "tid": 30,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 131.9
+  },
+  {
+   "qid": "31:concept",
+   "tid": 31,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 118.1
+  },
+  {
+   "qid": "31:keywords",
+   "tid": 31,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 117.5
+  },
+  {
+   "qid": "31:identifier",
+   "tid": 31,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 124.8
+  },
+  {
+   "qid": "32:concept",
+   "tid": 32,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 134.0
+  },
+  {
+   "qid": "32:keywords",
+   "tid": 32,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 125.1
+  },
+  {
+   "qid": "32:identifier",
+   "tid": 32,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 125.0
+  },
+  {
+   "qid": "33:concept",
+   "tid": 33,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 123.4
+  },
+  {
+   "qid": "33:keywords",
+   "tid": 33,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 114.9
+  },
+  {
+   "qid": "33:identifier",
+   "tid": 33,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 135.0
+  },
+  {
+   "qid": "34:concept",
+   "tid": 34,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 147.0
+  },
+  {
+   "qid": "34:keywords",
+   "tid": 34,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 10,
+   "n_results": 10,
+   "wall_ms": 120.9
+  },
+  {
+   "qid": "34:identifier",
+   "tid": 34,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 126.8
+  },
+  {
+   "qid": "35:concept",
+   "tid": 35,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 130.5
+  },
+  {
+   "qid": "35:keywords",
+   "tid": 35,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 112.0
+  },
+  {
+   "qid": "35:identifier",
+   "tid": 35,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 107.1
+  },
+  {
+   "qid": "36:concept",
+   "tid": 36,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 132.4
+  },
+  {
+   "qid": "36:keywords",
+   "tid": 36,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 8,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 133.4
+  },
+  {
+   "qid": "36:identifier",
+   "tid": 36,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 136.9
+  },
+  {
+   "qid": "37:concept",
+   "tid": 37,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 141.6
+  },
+  {
+   "qid": "37:keywords",
+   "tid": 37,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 6,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 120.8
+  },
+  {
+   "qid": "37:identifier",
+   "tid": 37,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 122.1
+  },
+  {
+   "qid": "38:concept",
+   "tid": 38,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 125.3
+  },
+  {
+   "qid": "38:keywords",
+   "tid": 38,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 130.0
+  },
+  {
+   "qid": "38:identifier",
+   "tid": 38,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 136.3
+  },
+  {
+   "qid": "39:concept",
+   "tid": 39,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 131.0
+  },
+  {
+   "qid": "39:keywords",
+   "tid": 39,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 113.7
+  },
+  {
+   "qid": "39:identifier",
+   "tid": 39,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 122.3
+  },
+  {
+   "qid": "40:concept",
+   "tid": 40,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 146.8
+  },
+  {
+   "qid": "40:keywords",
+   "tid": 40,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 127.5
+  },
+  {
+   "qid": "40:identifier",
+   "tid": 40,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 146.0
+  },
+  {
+   "qid": "41:concept",
+   "tid": 41,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 142.8
+  },
+  {
+   "qid": "41:keywords",
+   "tid": 41,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 120.0
+  },
+  {
+   "qid": "41:identifier",
+   "tid": 41,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 121.5
+  },
+  {
+   "qid": "42:concept",
+   "tid": 42,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 131.5
+  },
+  {
+   "qid": "42:keywords",
+   "tid": 42,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 116.0
+  },
+  {
+   "qid": "42:identifier",
+   "tid": 42,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 127.5
+  },
+  {
+   "qid": "43:concept",
+   "tid": 43,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 109.5
+  },
+  {
+   "qid": "43:keywords",
+   "tid": 43,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 109.9
+  },
+  {
+   "qid": "43:identifier",
+   "tid": 43,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 113.0
+  },
+  {
+   "qid": "44:concept",
+   "tid": 44,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 144.8
+  },
+  {
+   "qid": "44:keywords",
+   "tid": 44,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 112.2
+  },
+  {
+   "qid": "44:identifier",
+   "tid": 44,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 129.3
+  },
+  {
+   "qid": "45:concept",
+   "tid": 45,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 123.3
+  },
+  {
+   "qid": "45:keywords",
+   "tid": 45,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 107.7
+  },
+  {
+   "qid": "45:identifier",
+   "tid": 45,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 110.4
+  },
+  {
+   "qid": "46:concept",
+   "tid": 46,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 128.5
+  },
+  {
+   "qid": "46:keywords",
+   "tid": 46,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 120.4
+  },
+  {
+   "qid": "46:identifier",
+   "tid": 46,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 119.0
+  },
+  {
+   "qid": "47:concept",
+   "tid": 47,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 122.9
+  },
+  {
+   "qid": "47:keywords",
+   "tid": 47,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 113.3
+  },
+  {
+   "qid": "47:identifier",
+   "tid": 47,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 117.4
+  },
+  {
+   "qid": "48:concept",
+   "tid": 48,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 128.9
+  },
+  {
+   "qid": "48:keywords",
+   "tid": 48,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 117.4
+  },
+  {
+   "qid": "48:identifier",
+   "tid": 48,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 127.0
+  },
+  {
+   "qid": "49:concept",
+   "tid": 49,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 119.7
+  },
+  {
+   "qid": "49:keywords",
+   "tid": 49,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 114.7
+  },
+  {
+   "qid": "49:identifier",
+   "tid": 49,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 123.5
+  },
+  {
+   "qid": "50:concept",
+   "tid": 50,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 114.7
+  },
+  {
+   "qid": "50:keywords",
+   "tid": 50,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 112.0
+  },
+  {
+   "qid": "50:identifier",
+   "tid": 50,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 117.6
+  },
+  {
+   "qid": "51:concept",
+   "tid": 51,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 128.0
+  },
+  {
+   "qid": "51:keywords",
+   "tid": 51,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 120.2
+  },
+  {
+   "qid": "51:identifier",
+   "tid": 51,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 120.1
+  },
+  {
+   "qid": "52:concept",
+   "tid": 52,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 139.9
+  },
+  {
+   "qid": "52:keywords",
+   "tid": 52,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 121.1
+  },
+  {
+   "qid": "52:identifier",
+   "tid": 52,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 123.4
+  },
+  {
+   "qid": "53:concept",
+   "tid": 53,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 123.2
+  },
+  {
+   "qid": "53:keywords",
+   "tid": 53,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 115.7
+  },
+  {
+   "qid": "53:identifier",
+   "tid": 53,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 111.1
+  },
+  {
+   "qid": "54:concept",
+   "tid": 54,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 117.9
+  },
+  {
+   "qid": "54:keywords",
+   "tid": 54,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 8,
+   "file_rank": 8,
+   "n_results": 10,
+   "wall_ms": 102.8
+  },
+  {
+   "qid": "54:identifier",
+   "tid": 54,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 127.2
+  },
+  {
+   "qid": "55:concept",
+   "tid": 55,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 134.8
+  },
+  {
+   "qid": "55:keywords",
+   "tid": 55,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 113.5
+  },
+  {
+   "qid": "55:identifier",
+   "tid": 55,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 125.9
+  },
+  {
+   "qid": "56:concept",
+   "tid": 56,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 125.0
+  },
+  {
+   "qid": "56:keywords",
+   "tid": 56,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 120.9
+  },
+  {
+   "qid": "56:identifier",
+   "tid": 56,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 128.3
+  },
+  {
+   "qid": "57:concept",
+   "tid": 57,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 137.4
+  },
+  {
+   "qid": "57:keywords",
+   "tid": 57,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 122.3
+  },
+  {
+   "qid": "57:identifier",
+   "tid": 57,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 113.3
+  },
+  {
+   "qid": "58:concept",
+   "tid": 58,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 141.2
+  },
+  {
+   "qid": "58:keywords",
+   "tid": 58,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 120.0
+  },
+  {
+   "qid": "58:identifier",
+   "tid": 58,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 125.8
+  },
+  {
+   "qid": "59:concept",
+   "tid": 59,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 128.3
+  },
+  {
+   "qid": "59:keywords",
+   "tid": 59,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 10,
+   "file_rank": 10,
+   "n_results": 10,
+   "wall_ms": 126.9
+  },
+  {
+   "qid": "59:identifier",
+   "tid": 59,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 127.0
+  },
+  {
+   "qid": "60:concept",
+   "tid": 60,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 147.3
+  },
+  {
+   "qid": "60:keywords",
+   "tid": 60,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 128.6
+  },
+  {
+   "qid": "60:identifier",
+   "tid": 60,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 7,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 121.6
+  },
+  {
+   "qid": "61:concept",
+   "tid": 61,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 7,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 137.9
+  },
+  {
+   "qid": "61:keywords",
+   "tid": 61,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 125.8
+  },
+  {
+   "qid": "61:identifier",
+   "tid": 61,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 129.5
+  },
+  {
+   "qid": "62:concept",
+   "tid": 62,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 131.5
+  },
+  {
+   "qid": "62:keywords",
+   "tid": 62,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 127.5
+  },
+  {
+   "qid": "62:identifier",
+   "tid": 62,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 128.0
+  },
+  {
+   "qid": "63:concept",
+   "tid": 63,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 126.7
+  },
+  {
+   "qid": "63:keywords",
+   "tid": 63,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 108.3
+  },
+  {
+   "qid": "63:identifier",
+   "tid": 63,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 122.1
+  },
+  {
+   "qid": "64:concept",
+   "tid": 64,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 138.6
+  },
+  {
+   "qid": "64:keywords",
+   "tid": 64,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 123.9
+  },
+  {
+   "qid": "64:identifier",
+   "tid": 64,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 133.2
+  },
+  {
+   "qid": "65:concept",
+   "tid": 65,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 132.9
+  },
+  {
+   "qid": "65:keywords",
+   "tid": 65,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 115.0
+  },
+  {
+   "qid": "65:identifier",
+   "tid": 65,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 118.8
+  },
+  {
+   "qid": "66:concept",
+   "tid": 66,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 129.7
+  },
+  {
+   "qid": "66:keywords",
+   "tid": 66,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 119.6
+  },
+  {
+   "qid": "66:identifier",
+   "tid": 66,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 123.3
+  },
+  {
+   "qid": "67:concept",
+   "tid": 67,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 138.1
+  },
+  {
+   "qid": "67:keywords",
+   "tid": 67,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 123.4
+  },
+  {
+   "qid": "67:identifier",
+   "tid": 67,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 127.5
+  },
+  {
+   "qid": "68:concept",
+   "tid": 68,
+   "style": "concept",
+   "language": "ruby",
+   "rank": 3,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 124.8
+  },
+  {
+   "qid": "68:keywords",
+   "tid": 68,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": 8,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 119.4
+  },
+  {
+   "qid": "68:identifier",
+   "tid": 68,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 133.7
+  },
+  {
+   "qid": "69:concept",
+   "tid": 69,
+   "style": "concept",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 122.6
+  },
+  {
+   "qid": "69:keywords",
+   "tid": 69,
+   "style": "keywords",
+   "language": "ruby",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 113.3
+  },
+  {
+   "qid": "69:identifier",
+   "tid": 69,
+   "style": "identifier",
+   "language": "ruby",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 132.2
+  },
+  {
+   "qid": "70:concept",
+   "tid": 70,
+   "style": "concept",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 147.8
+  },
+  {
+   "qid": "70:keywords",
+   "tid": 70,
+   "style": "keywords",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 123.1
+  },
+  {
+   "qid": "70:identifier",
+   "tid": 70,
+   "style": "identifier",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 129.3
+  },
+  {
+   "qid": "71:concept",
+   "tid": 71,
+   "style": "concept",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 129.0
+  },
+  {
+   "qid": "71:keywords",
+   "tid": 71,
+   "style": "keywords",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 123.6
+  },
+  {
+   "qid": "71:identifier",
+   "tid": 71,
+   "style": "identifier",
+   "language": "typescript",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 116.1
+  },
+  {
+   "qid": "72:concept",
+   "tid": 72,
+   "style": "concept",
+   "language": "tsx",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 148.2
+  },
+  {
+   "qid": "72:keywords",
+   "tid": 72,
+   "style": "keywords",
+   "language": "tsx",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 115.3
+  },
+  {
+   "qid": "72:identifier",
+   "tid": 72,
+   "style": "identifier",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 122.7
+  },
+  {
+   "qid": "73:concept",
+   "tid": 73,
+   "style": "concept",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 134.2
+  },
+  {
+   "qid": "73:keywords",
+   "tid": 73,
+   "style": "keywords",
+   "language": "tsx",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 113.8
+  },
+  {
+   "qid": "73:identifier",
+   "tid": 73,
+   "style": "identifier",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 124.3
+  },
+  {
+   "qid": "74:concept",
+   "tid": 74,
+   "style": "concept",
+   "language": "typescript",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 134.6
+  },
+  {
+   "qid": "74:keywords",
+   "tid": 74,
+   "style": "keywords",
+   "language": "typescript",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 109.3
+  },
+  {
+   "qid": "74:identifier",
+   "tid": 74,
+   "style": "identifier",
+   "language": "typescript",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 112.8
+  },
+  {
+   "qid": "75:concept",
+   "tid": 75,
+   "style": "concept",
+   "language": "tsx",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 143.1
+  },
+  {
+   "qid": "75:keywords",
+   "tid": 75,
+   "style": "keywords",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 112.8
+  },
+  {
+   "qid": "75:identifier",
+   "tid": 75,
+   "style": "identifier",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 115.5
+  },
+  {
+   "qid": "76:concept",
+   "tid": 76,
+   "style": "concept",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 146.6
+  },
+  {
+   "qid": "76:keywords",
+   "tid": 76,
+   "style": "keywords",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 128.8
+  },
+  {
+   "qid": "76:identifier",
+   "tid": 76,
+   "style": "identifier",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 128.0
+  },
+  {
+   "qid": "77:concept",
+   "tid": 77,
+   "style": "concept",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 145.9
+  },
+  {
+   "qid": "77:keywords",
+   "tid": 77,
+   "style": "keywords",
+   "language": "tsx",
+   "rank": 5,
+   "file_rank": 5,
+   "n_results": 10,
+   "wall_ms": 126.7
+  },
+  {
+   "qid": "77:identifier",
+   "tid": 77,
+   "style": "identifier",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 127.1
+  },
+  {
+   "qid": "78:concept",
+   "tid": 78,
+   "style": "concept",
+   "language": "typescript",
+   "rank": 8,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 134.8
+  },
+  {
+   "qid": "78:keywords",
+   "tid": 78,
+   "style": "keywords",
+   "language": "typescript",
+   "rank": 4,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 109.0
+  },
+  {
+   "qid": "78:identifier",
+   "tid": 78,
+   "style": "identifier",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 134.7
+  },
+  {
+   "qid": "79:concept",
+   "tid": 79,
+   "style": "concept",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 116.0
+  },
+  {
+   "qid": "79:keywords",
+   "tid": 79,
+   "style": "keywords",
+   "language": "tsx",
+   "rank": 4,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 113.7
+  },
+  {
+   "qid": "79:identifier",
+   "tid": 79,
+   "style": "identifier",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 114.4
+  },
+  {
+   "qid": "80:concept",
+   "tid": 80,
+   "style": "concept",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 120.3
+  },
+  {
+   "qid": "80:keywords",
+   "tid": 80,
+   "style": "keywords",
+   "language": "typescript",
+   "rank": 6,
+   "file_rank": 6,
+   "n_results": 10,
+   "wall_ms": 112.4
+  },
+  {
+   "qid": "80:identifier",
+   "tid": 80,
+   "style": "identifier",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 112.6
+  },
+  {
+   "qid": "81:concept",
+   "tid": 81,
+   "style": "concept",
+   "language": "typescript",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 133.8
+  },
+  {
+   "qid": "81:keywords",
+   "tid": 81,
+   "style": "keywords",
+   "language": "typescript",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 119.3
+  },
+  {
+   "qid": "81:identifier",
+   "tid": 81,
+   "style": "identifier",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 118.3
+  },
+  {
+   "qid": "82:concept",
+   "tid": 82,
+   "style": "concept",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 128.3
+  },
+  {
+   "qid": "82:keywords",
+   "tid": 82,
+   "style": "keywords",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 109.6
+  },
+  {
+   "qid": "82:identifier",
+   "tid": 82,
+   "style": "identifier",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 119.8
+  },
+  {
+   "qid": "83:concept",
+   "tid": 83,
+   "style": "concept",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 129.8
+  },
+  {
+   "qid": "83:keywords",
+   "tid": 83,
+   "style": "keywords",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 117.5
+  },
+  {
+   "qid": "83:identifier",
+   "tid": 83,
+   "style": "identifier",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 115.7
+  },
+  {
+   "qid": "84:concept",
+   "tid": 84,
+   "style": "concept",
+   "language": "typescript",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 147.0
+  },
+  {
+   "qid": "84:keywords",
+   "tid": 84,
+   "style": "keywords",
+   "language": "typescript",
+   "rank": 3,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 128.1
+  },
+  {
+   "qid": "84:identifier",
+   "tid": 84,
+   "style": "identifier",
+   "language": "typescript",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 111.1
+  },
+  {
+   "qid": "85:concept",
+   "tid": 85,
+   "style": "concept",
+   "language": "typescript",
+   "rank": 4,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 159.6
+  },
+  {
+   "qid": "85:keywords",
+   "tid": 85,
+   "style": "keywords",
+   "language": "typescript",
+   "rank": null,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 145.8
+  },
+  {
+   "qid": "85:identifier",
+   "tid": 85,
+   "style": "identifier",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 142.0
+  },
+  {
+   "qid": "86:concept",
+   "tid": 86,
+   "style": "concept",
+   "language": "typescript",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 130.0
+  },
+  {
+   "qid": "86:keywords",
+   "tid": 86,
+   "style": "keywords",
+   "language": "typescript",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 128.8
+  },
+  {
+   "qid": "86:identifier",
+   "tid": 86,
+   "style": "identifier",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 128.5
+  },
+  {
+   "qid": "87:concept",
+   "tid": 87,
+   "style": "concept",
+   "language": "typescript",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 141.4
+  },
+  {
+   "qid": "87:keywords",
+   "tid": 87,
+   "style": "keywords",
+   "language": "typescript",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 126.5
+  },
+  {
+   "qid": "87:identifier",
+   "tid": 87,
+   "style": "identifier",
+   "language": "typescript",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 138.6
+  },
+  {
+   "qid": "88:concept",
+   "tid": 88,
+   "style": "concept",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 141.8
+  },
+  {
+   "qid": "88:keywords",
+   "tid": 88,
+   "style": "keywords",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 126.3
+  },
+  {
+   "qid": "88:identifier",
+   "tid": 88,
+   "style": "identifier",
+   "language": "typescript",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 126.6
+  },
+  {
+   "qid": "89:concept",
+   "tid": 89,
+   "style": "concept",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 133.7
+  },
+  {
+   "qid": "89:keywords",
+   "tid": 89,
+   "style": "keywords",
+   "language": "tsx",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 110.3
+  },
+  {
+   "qid": "89:identifier",
+   "tid": 89,
+   "style": "identifier",
+   "language": "tsx",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 120.1
+  },
+  {
+   "qid": "90:concept",
+   "tid": 90,
+   "style": "concept",
+   "language": "go",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 141.7
+  },
+  {
+   "qid": "90:keywords",
+   "tid": 90,
+   "style": "keywords",
+   "language": "go",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 119.5
+  },
+  {
+   "qid": "90:identifier",
+   "tid": 90,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 114.5
+  },
+  {
+   "qid": "91:concept",
+   "tid": 91,
+   "style": "concept",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 126.7
+  },
+  {
+   "qid": "91:keywords",
+   "tid": 91,
+   "style": "keywords",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 108.1
+  },
+  {
+   "qid": "91:identifier",
+   "tid": 91,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 113.8
+  },
+  {
+   "qid": "92:concept",
+   "tid": 92,
+   "style": "concept",
+   "language": "go",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 131.5
+  },
+  {
+   "qid": "92:keywords",
+   "tid": 92,
+   "style": "keywords",
+   "language": "go",
+   "rank": 6,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 105.7
+  },
+  {
+   "qid": "92:identifier",
+   "tid": 92,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 103.4
+  },
+  {
+   "qid": "93:concept",
+   "tid": 93,
+   "style": "concept",
+   "language": "go",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 126.7
+  },
+  {
+   "qid": "93:keywords",
+   "tid": 93,
+   "style": "keywords",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 120.8
+  },
+  {
+   "qid": "93:identifier",
+   "tid": 93,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 119.0
+  },
+  {
+   "qid": "94:concept",
+   "tid": 94,
+   "style": "concept",
+   "language": "go",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 129.7
+  },
+  {
+   "qid": "94:keywords",
+   "tid": 94,
+   "style": "keywords",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 113.7
+  },
+  {
+   "qid": "94:identifier",
+   "tid": 94,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 105.9
+  },
+  {
+   "qid": "95:concept",
+   "tid": 95,
+   "style": "concept",
+   "language": "go",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 138.6
+  },
+  {
+   "qid": "95:keywords",
+   "tid": 95,
+   "style": "keywords",
+   "language": "go",
+   "rank": null,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 120.2
+  },
+  {
+   "qid": "95:identifier",
+   "tid": 95,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 125.3
+  },
+  {
+   "qid": "96:concept",
+   "tid": 96,
+   "style": "concept",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 123.7
+  },
+  {
+   "qid": "96:keywords",
+   "tid": 96,
+   "style": "keywords",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 107.0
+  },
+  {
+   "qid": "96:identifier",
+   "tid": 96,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 105.1
+  },
+  {
+   "qid": "97:concept",
+   "tid": 97,
+   "style": "concept",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 140.3
+  },
+  {
+   "qid": "97:keywords",
+   "tid": 97,
+   "style": "keywords",
+   "language": "go",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 130.7
+  },
+  {
+   "qid": "97:identifier",
+   "tid": 97,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 133.1
+  },
+  {
+   "qid": "98:concept",
+   "tid": 98,
+   "style": "concept",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 114.6
+  },
+  {
+   "qid": "98:keywords",
+   "tid": 98,
+   "style": "keywords",
+   "language": "go",
+   "rank": 3,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 111.8
+  },
+  {
+   "qid": "98:identifier",
+   "tid": 98,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 114.7
+  },
+  {
+   "qid": "99:concept",
+   "tid": 99,
+   "style": "concept",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 125.6
+  },
+  {
+   "qid": "99:keywords",
+   "tid": 99,
+   "style": "keywords",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 105.8
+  },
+  {
+   "qid": "99:identifier",
+   "tid": 99,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 114.6
+  },
+  {
+   "qid": "100:concept",
+   "tid": 100,
+   "style": "concept",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 126.1
+  },
+  {
+   "qid": "100:keywords",
+   "tid": 100,
+   "style": "keywords",
+   "language": "go",
+   "rank": 3,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 113.7
+  },
+  {
+   "qid": "100:identifier",
+   "tid": 100,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 126.7
+  },
+  {
+   "qid": "101:concept",
+   "tid": 101,
+   "style": "concept",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 127.6
+  },
+  {
+   "qid": "101:keywords",
+   "tid": 101,
+   "style": "keywords",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 116.2
+  },
+  {
+   "qid": "101:identifier",
+   "tid": 101,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 119.4
+  },
+  {
+   "qid": "102:concept",
+   "tid": 102,
+   "style": "concept",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 123.2
+  },
+  {
+   "qid": "102:keywords",
+   "tid": 102,
+   "style": "keywords",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 103.8
+  },
+  {
+   "qid": "102:identifier",
+   "tid": 102,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 105.1
+  },
+  {
+   "qid": "103:concept",
+   "tid": 103,
+   "style": "concept",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 119.0
+  },
+  {
+   "qid": "103:keywords",
+   "tid": 103,
+   "style": "keywords",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 111.8
+  },
+  {
+   "qid": "103:identifier",
+   "tid": 103,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 111.3
+  },
+  {
+   "qid": "104:concept",
+   "tid": 104,
+   "style": "concept",
+   "language": "go",
+   "rank": 9,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 133.3
+  },
+  {
+   "qid": "104:keywords",
+   "tid": 104,
+   "style": "keywords",
+   "language": "go",
+   "rank": 3,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 126.7
+  },
+  {
+   "qid": "104:identifier",
+   "tid": 104,
+   "style": "identifier",
+   "language": "go",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 135.9
+  },
+  {
+   "qid": "105:concept",
+   "tid": 105,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 107.6
+  },
+  {
+   "qid": "105:keywords",
+   "tid": 105,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 106.0
+  },
+  {
+   "qid": "105:identifier",
+   "tid": 105,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 108.2
+  },
+  {
+   "qid": "106:concept",
+   "tid": 106,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 105.9
+  },
+  {
+   "qid": "106:keywords",
+   "tid": 106,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 103.0
+  },
+  {
+   "qid": "106:identifier",
+   "tid": 106,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 102.8
+  },
+  {
+   "qid": "107:concept",
+   "tid": 107,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 113.7
+  },
+  {
+   "qid": "107:keywords",
+   "tid": 107,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 104.9
+  },
+  {
+   "qid": "107:identifier",
+   "tid": 107,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 103.2
+  },
+  {
+   "qid": "108:concept",
+   "tid": 108,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 4,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 118.8
+  },
+  {
+   "qid": "108:keywords",
+   "tid": 108,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 111.3
+  },
+  {
+   "qid": "108:identifier",
+   "tid": 108,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 133.5
+  },
+  {
+   "qid": "109:concept",
+   "tid": 109,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 116.6
+  },
+  {
+   "qid": "109:keywords",
+   "tid": 109,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 109.2
+  },
+  {
+   "qid": "109:identifier",
+   "tid": 109,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 106.9
+  },
+  {
+   "qid": "110:concept",
+   "tid": 110,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 131.9
+  },
+  {
+   "qid": "110:keywords",
+   "tid": 110,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 113.3
+  },
+  {
+   "qid": "110:identifier",
+   "tid": 110,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 120.4
+  },
+  {
+   "qid": "111:concept",
+   "tid": 111,
+   "style": "concept",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 9,
+   "n_results": 10,
+   "wall_ms": 121.9
+  },
+  {
+   "qid": "111:keywords",
+   "tid": 111,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 98.1
+  },
+  {
+   "qid": "111:identifier",
+   "tid": 111,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 9,
+   "file_rank": 4,
+   "n_results": 10,
+   "wall_ms": 102.0
+  },
+  {
+   "qid": "112:concept",
+   "tid": 112,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 115.9
+  },
+  {
+   "qid": "112:keywords",
+   "tid": 112,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 112.9
+  },
+  {
+   "qid": "112:identifier",
+   "tid": 112,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 7,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 113.4
+  },
+  {
+   "qid": "113:concept",
+   "tid": 113,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 7,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 126.7
+  },
+  {
+   "qid": "113:keywords",
+   "tid": 113,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 106.9
+  },
+  {
+   "qid": "113:identifier",
+   "tid": 113,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 118.4
+  },
+  {
+   "qid": "114:concept",
+   "tid": 114,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 132.6
+  },
+  {
+   "qid": "114:keywords",
+   "tid": 114,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 10,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 111.6
+  },
+  {
+   "qid": "114:identifier",
+   "tid": 114,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 114.9
+  },
+  {
+   "qid": "115:concept",
+   "tid": 115,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 131.0
+  },
+  {
+   "qid": "115:keywords",
+   "tid": 115,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 105.1
+  },
+  {
+   "qid": "115:identifier",
+   "tid": 115,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 111.3
+  },
+  {
+   "qid": "116:concept",
+   "tid": 116,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 108.7
+  },
+  {
+   "qid": "116:keywords",
+   "tid": 116,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 107.7
+  },
+  {
+   "qid": "116:identifier",
+   "tid": 116,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 108.8
+  },
+  {
+   "qid": "117:concept",
+   "tid": 117,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 122.3
+  },
+  {
+   "qid": "117:keywords",
+   "tid": 117,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 104.3
+  },
+  {
+   "qid": "117:identifier",
+   "tid": 117,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 113.3
+  },
+  {
+   "qid": "118:concept",
+   "tid": 118,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 121.8
+  },
+  {
+   "qid": "118:keywords",
+   "tid": 118,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 3,
+   "n_results": 10,
+   "wall_ms": 101.7
+  },
+  {
+   "qid": "118:identifier",
+   "tid": 118,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 6,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 102.8
+  },
+  {
+   "qid": "119:concept",
+   "tid": 119,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 7,
+   "file_rank": 7,
+   "n_results": 10,
+   "wall_ms": 140.8
+  },
+  {
+   "qid": "119:keywords",
+   "tid": 119,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 115.5
+  },
+  {
+   "qid": "119:identifier",
+   "tid": 119,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": null,
+   "n_results": 10,
+   "wall_ms": 131.6
+  },
+  {
+   "qid": "120:concept",
+   "tid": 120,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 121.3
+  },
+  {
+   "qid": "120:keywords",
+   "tid": 120,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 107.6
+  },
+  {
+   "qid": "120:identifier",
+   "tid": 120,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 128.1
+  },
+  {
+   "qid": "121:concept",
+   "tid": 121,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 130.0
+  },
+  {
+   "qid": "121:keywords",
+   "tid": 121,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 117.7
+  },
+  {
+   "qid": "121:identifier",
+   "tid": 121,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 125.2
+  },
+  {
+   "qid": "122:concept",
+   "tid": 122,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 2,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 109.9
+  },
+  {
+   "qid": "122:keywords",
+   "tid": 122,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": null,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 109.5
+  },
+  {
+   "qid": "122:identifier",
+   "tid": 122,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 6,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 102.3
+  },
+  {
+   "qid": "123:concept",
+   "tid": 123,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 3,
+   "file_rank": 2,
+   "n_results": 10,
+   "wall_ms": 134.4
+  },
+  {
+   "qid": "123:keywords",
+   "tid": 123,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 116.3
+  },
+  {
+   "qid": "123:identifier",
+   "tid": 123,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 123.2
+  },
+  {
+   "qid": "124:concept",
+   "tid": 124,
+   "style": "concept",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 130.8
+  },
+  {
+   "qid": "124:keywords",
+   "tid": 124,
+   "style": "keywords",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 112.2
+  },
+  {
+   "qid": "124:identifier",
+   "tid": 124,
+   "style": "identifier",
+   "language": "markdown",
+   "rank": 1,
+   "file_rank": 1,
+   "n_results": 10,
+   "wall_ms": 112.5
+  }
+ ]
+}
