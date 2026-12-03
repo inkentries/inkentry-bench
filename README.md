@@ -143,6 +143,8 @@ not for a published figure.
 | Retrieval | Known-item code (`codeknown/`) | model-agnostic | On indexer/chunker/ranking changes |
 | Retrieval | Own-repo golden set | model-agnostic | On indexer/chunker/ranking changes |
 | Retrieval | Code-graph | model-agnostic | On graph/indexer changes |
+| Lab | Embedder post-training (`posttrain/`) | F2LLM-v2-330M, fine-tuned | Experimental; pipeline only, no result yet |
+| Lab | Multi-vector quality per byte (`lateon/`) | LateOn-Code-edge vs F2LLM | Experimental |
 
 ---
 
@@ -448,6 +450,27 @@ delta.
 
 **Metrics:** `recall_at_1`, `recall_at_5`, `recall_at_10`, `mrr_at_10`,
 `file_recall_at_10`
+
+---
+
+## Lab: embedder experiments
+
+Two experiments reuse codeknown's sets, hit rule and result format. Both need
+the ML requirements (`requirements-ml.txt`, kept apart from
+`requirements.txt` because torch alone is gigabytes). Each README says which
+half exists.
+
+- **`posttrain/`** fine-tunes the product's embedder on pairs mined from
+  public PR history (PR description → changed chunks). It then exports to the
+  GGUF the product loads, verified numerically through inkentry's own engine,
+  and measures the result with codeknown in `hybrid` mode through the real
+  server.
+- **`lateon/`** compares LateOn-Code-edge with token pooling and 2-bit
+  residual compression against F2LLM. It plots quality against bytes per
+  chunk on `code-knownitem-lago/v1`.
+
+`lab/common.py` holds what they share: chunk export from an index, the
+product's embedding text, and a port of its hybrid fusion.
 
 ---
 

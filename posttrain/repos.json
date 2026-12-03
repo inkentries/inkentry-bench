@@ -1,0 +1,20 @@
+{
+  "_comment": "Repositories mined for PR-derived training pairs. A repo is used only through its git history: the PR description (from a squash-merge commit) is the query, the chunks the PR changed are the positives. `split` keeps whole repositories out of training so the held-out metric measures transfer, not memory. `exclude` lists the corpora of every codeknown eval set: training on them would contaminate the guard sets, and mine_pairs.py refuses them.",
+  "exclude": [
+    "getlago/lago",
+    "getlago/lago-api",
+    "getlago/lago-front",
+    "inkentries/inkentry"
+  ],
+  "repos": [
+    {"url": "https://github.com/go-gitea/gitea", "language": "go", "license": "MIT", "split": "train", "min_body_chars": 120},
+    {"url": "https://github.com/faker-ruby/faker", "language": "ruby", "license": "MIT", "split": "train", "min_body_chars": 120},
+    {"url": "https://github.com/honojs/hono", "language": "typescript", "license": "MIT", "split": "train", "min_body_chars": 120},
+    {"url": "https://github.com/withastro/astro", "language": "typescript", "license": "MIT", "split": "train", "min_body_chars": 120},
+    {"url": "https://github.com/charmbracelet/bubbletea", "language": "go", "license": "MIT", "split": "train", "min_body_chars": 120},
+    {"url": "https://github.com/vitest-dev/vitest", "language": "typescript", "license": "MIT", "split": "train", "min_body_chars": 0,
+     "_note": "squash commits carry the PR title only: short queries, closest to what a developer types"},
+    {"url": "https://github.com/caddyserver/caddy", "language": "go", "license": "Apache-2.0", "split": "heldout", "min_body_chars": 120},
+    {"url": "https://github.com/encode/httpx", "language": "python", "license": "BSD-3-Clause", "split": "heldout", "min_body_chars": 120}
+  ]
+}
