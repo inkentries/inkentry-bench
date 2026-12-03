@@ -228,6 +228,38 @@ def print_table(rows: list[dict], baseline_bytes: float) -> None:
               f"{r['dense_mrr10'] if r['dense_mrr10'] is not None else '-':>6} | {r['fused_r10']:>10} {r['fused_mrr10']:>6}")
 
 
+def pool_hierarchical(docs: list[torch.Tensor], pool_factor: int, protected: int = 1) -> list[torch.Tensor]:
+    """PyLate's training-free token pooling (ColBERT.pool_embeddings_hierarchical):
+    Ward clustering on cosine distance into len/pool_factor clusters, each
+    replaced by its mean, the first `protected` tokens kept as they are.
+
+    Reimplemented for one fix: near-identical tokens give a cosine a hair above
+    1 in fp32, so `1 - cos` goes slightly negative and scipy rejects the
+    linkage (it crashed on the full Lago set). Distances are clamped at 0.
+    """
+    from scipy.cluster import hierarchy
+
+    out = []
+    for d in docs:
+        keep, rest = d[:protected], d[protected:]
+        n = len(rest)
+        k = max(n // pool_factor, 1)
+        if k >= n:
+            out.append(d)
+            continue
+        dist = np.clip(1.0 - (rest @ rest.T).numpy(), 0.0, None)
+        labels = hierarchy.fcluster(hierarchy.linkage(dist[np.triu_indices(n, k=1)], method="ward"),
+                                    t=k, criterion="maxclust") - 1
+        lab = torch.from_numpy(labels.astype(np.int64))
+        m = int(lab.max()) + 1
+        sums = torch.zeros(m, rest.shape[1]).index_add_(0, lab, rest)
+        counts = torch.zeros(m).index_add_(0, lab, torch.ones(n))
+        mask = counts > 0  # fcluster may return fewer clusters than asked
+        pooled = sums[mask] / counts[mask].unsqueeze(1)  # means, not renormalised (as PyLate)
+        out.append(torch.cat([keep, pooled]))
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--set", default="code-knownitem-lago/v1")
@@ -306,7 +338,7 @@ def main() -> None:
         per_doc = [d.float() for d in ldocs]
         if pf > 1:
             t0 = time.monotonic()
-            per_doc = model.pool_embeddings_hierarchical(per_doc, pool_factor=pf, protected_tokens=1)
+            per_doc = pool_hierarchical(per_doc, pf, protected=1)
             timing[f"lateon_pool{pf}_seconds"] = round(time.monotonic() - t0, 1)
         store = TokenStore(per_doc)
         tok_per_chunk = store.n_tokens / n

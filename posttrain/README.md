@@ -177,7 +177,7 @@ python3 codeknown/compare.py results/<before>.json results/<after>.json
 | export | base weights | bit-identical to production GGUF |
 | export | smoke model | numeric check 0.9975 min cosine |
 | server swap | sandboxed GGUF, tiny corpus | server loaded the candidate path; hybrid search answered |
-| eval_proxy | held-out PRs, base model, httpx | see the posttrain-heldout-pr result |
+| eval_proxy | held-out PRs, base model, 21 httpx PRs, `--max-len 256` | R@1 0.24, R@10 0.67, R@100 0.86, MRR@10 0.38 (n=21: a smoke, not a baseline) |
 
 `eval_codeknown.sh` has not been run end to end on a full set here: a hybrid
 index of Lago means embedding about 24k chunks on a 4-core CPU. Its parts (the
